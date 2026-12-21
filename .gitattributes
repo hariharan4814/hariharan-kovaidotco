@@ -1,0 +1,2 @@
+# Preserve the frozen source bytes checked by analysis.py on every platform.
+data/fremont.csv -text

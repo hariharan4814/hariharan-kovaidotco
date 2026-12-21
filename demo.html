@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fremont Bridge • A week in December</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#112d41;--muted:#476375;--sea:#00766a;--rust:#b44819;--line:#d8e2e5}
+body{margin:0;background:#f6f7f3;color:var(--ink);font:16px/1.5 Roboto,"Segoe UI",Arial,sans-serif}
+main{max-width:1130px;margin:auto;padding:24px 38px 40px}
+header,nav,footer,.switch,.legend,.split{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+header,footer,.split{justify-content:space-between}
+header{border-bottom:1px solid var(--ink);padding-bottom:18px}
+header strong,.overline{font-size:12px;letter-spacing:1.65px;text-transform:uppercase;font-weight:750;color:var(--sea)}
+a{color:var(--sea);font-weight:600;font-size:14px;text-underline-offset:4px}
+h1,h2,p{margin:0}h1{font-size:clamp(32px,4.1vw,54px);line-height:1.12;letter-spacing:-.04em;margin:8px 0}
+h2{font-size:22px;letter-spacing:-.02em;line-height:1.25;margin:7px 0 12px}
+p{color:var(--muted)}.hero{padding:30px 0 26px}.hero p{max-width:690px}
+label{font-size:14px;cursor:pointer;display:inline-flex;align-items:center;gap:7px}
+input{width:18px;height:18px;accent-color:var(--sea)}
+.grid{display:grid;grid-template-columns:1.9fr 1fr;gap:20px}
+article{background:white;padding:24px;border:1px solid var(--line);border-radius:12px}
+.legend{font-size:13px;color:var(--muted);gap:14px}
+.legend i{display:inline-block;height:10px;width:10px;background:var(--sea);margin-right:5px}
+.legend span+span i{background:#86a2b3}
+.rows{margin:20px 0 8px;font-variant-numeric:tabular-nums}
+.row{display:grid;grid-template-columns:60px 1fr;align-items:center;gap:10px;padding:6px 0}
+.row b{font-size:14px;font-weight:600}
+.bars{display:grid;gap:3px;padding-right:48px;border-left:1px solid var(--line)}
+.bar{height:13px;background:var(--sea);position:relative;border-radius:0 3px 3px 0}
+.bar+div{background:#86a2b3;height:9px}
+.bar span{position:absolute;left:100%;padding-left:7px;top:50%;transform:translateY(-50%);font-size:13px;font-weight:650}
+.bar+div span{font-weight:400;color:var(--muted)}
+.note{font-size:14px;margin-top:18px;border-top:1px solid var(--line);padding-top:14px}
+aside{background:var(--ink);color:white;padding:26px;border-radius:12px}
+aside .overline,aside em{color:#83e0cc}aside em{font-style:normal;display:block;font-size:46px;font-weight:650;letter-spacing:-1.5px}
+aside p{font-size:15px;color:#e0ebf0;margin-bottom:17px}
+aside h2{margin-top:0}aside hr{border:0;border-top:1px solid #446071;margin:21px 0}
+aside a{color:#a9ecde}
+details{margin-top:16px;background:white;border:1px solid var(--line);border-radius:10px;padding:16px 22px}
+summary{cursor:pointer;font-weight:650}details p{margin-top:9px;font-size:15px}
+footer{font-size:13px;color:var(--muted);margin-top:26px}
+.alt{display:none}main:has(#zeros:checked) .base{display:none}main:has(#zeros:checked) .alt{display:inline}
+main:has(#zeros:checked) div.alt{display:block}
+@media(max-width:800px){main{padding:20px 15px}.grid{grid-template-columns:1fr}article,aside{padding:18px}.hero{padding:22px 0}.row{grid-template-columns:50px 1fr}.split{gap:12px}}
+</style>
+<main>
+<header><strong>Fremont Bridge &nbsp; / &nbsp; Seattle</strong>
+<nav><a href="output/pdf/01_insights.pdf">Insights PDF</a><a href="output/pdf/02_forecast.pdf">Technical PDF</a><a href="output/forecast.csv">Daily CSV</a></nav></header>
+<section class="hero">
+<div class="overline">1–7 December 2026 &nbsp; • &nbsp; Seven-day forecast</div>
+<h1><span class="base">15,216</span><span class="alt">14,292</span> projected crossings</h1>
+<div class="split"><p>Repeating the previous week gives 10,772 crossings.</p>
+<label><input type="checkbox" id="zeros">Include the suspect November zeros</label></div>
+</section>
+<div class="grid">
+<article>
+<div class="split"><h2>Daily crossings</h2><div class="legend"><span><i></i>Model</span><span><i></i>Last week</span></div></div>
+<div class="base rows"><div class="row"><b>Tue 01</b><div class="bars"><div class="bar" style="width:89.700%"><span>2,691</span></div><div class="bar" style="width:80.567%"><span>2,417</span></div></div></div>
+<div class="row"><b>Wed 02</b><div class="bars"><div class="bar" style="width:87.600%"><span>2,628</span></div><div class="bar" style="width:52.567%"><span>1,577</span></div></div></div>
+<div class="row"><b>Thu 03</b><div class="bars"><div class="bar" style="width:86.100%"><span>2,583</span></div><div class="bar" style="width:25.500%"><span>765</span></div></div></div>
+<div class="row"><b>Fri 04</b><div class="bars"><div class="bar" style="width:68.167%"><span>2,045</span></div><div class="bar" style="width:34.900%"><span>1,047</span></div></div></div>
+<div class="row"><b>Sat 05</b><div class="bars"><div class="bar" style="width:54.333%"><span>1,630</span></div><div class="bar" style="width:66.233%"><span>1,987</span></div></div></div>
+<div class="row"><b>Sun 06</b><div class="bars"><div class="bar" style="width:46.500%"><span>1,395</span></div><div class="bar" style="width:40.067%"><span>1,202</span></div></div></div>
+<div class="row"><b>Mon 07</b><div class="bars"><div class="bar" style="width:74.800%"><span>2,244</span></div><div class="bar" style="width:59.233%"><span>1,777</span></div></div></div></div>
+<div class="alt rows"><div class="row"><b>Tue 01</b><div class="bars"><div class="bar" style="width:84.200%"><span>2,526</span></div><div class="bar" style="width:80.567%"><span>2,417</span></div></div></div>
+<div class="row"><b>Wed 02</b><div class="bars"><div class="bar" style="width:82.033%"><span>2,461</span></div><div class="bar" style="width:52.567%"><span>1,577</span></div></div></div>
+<div class="row"><b>Thu 03</b><div class="bars"><div class="bar" style="width:81.367%"><span>2,441</span></div><div class="bar" style="width:25.500%"><span>765</span></div></div></div>
+<div class="row"><b>Fri 04</b><div class="bars"><div class="bar" style="width:63.800%"><span>1,914</span></div><div class="bar" style="width:34.900%"><span>1,047</span></div></div></div>
+<div class="row"><b>Sat 05</b><div class="bars"><div class="bar" style="width:50.967%"><span>1,529</span></div><div class="bar" style="width:66.233%"><span>1,987</span></div></div></div>
+<div class="row"><b>Sun 06</b><div class="bars"><div class="bar" style="width:43.633%"><span>1,309</span></div><div class="bar" style="width:40.067%"><span>1,202</span></div></div></div>
+<div class="row"><b>Mon 07</b><div class="bars"><div class="bar" style="width:70.400%"><span>2,112</span></div><div class="bar" style="width:59.233%"><span>1,777</span></div></div></div></div>
+<p class="note"><b>Why Thursday stands out.</b> The counter recorded 3,766 crossings on 19 November and only 765 a week later. The baseline copies 765 directly into 3 December.</p>
+</article>
+<aside>
+<div class="overline">52 historical weeks</div>
+<em><span class="base">21.3%</span><span class="alt">22.5%</span></em>
+<h2>lower error than last week’s baseline</h2>
+<p>Mean absolute error was <b class="base">614 versus 780</b><b class="alt">638 versus 823</b> crossings per day across <span class="base">352</span><span class="alt">364</span> historical dates.</p>
+<hr>
+<h2>133 hours of zeros</h2>
+<p>The next longest run lasted five hours. A counter outage is possible. <span class="base">This view excludes 13–18 November from the analysis.</span><span class="alt">Keeping the zeros adds 12 test dates and lowers the forecast by 924. On the original 352 dates, model error changes from 613.75 to 613.07.</span></p>
+<a class="base" href="output/backtest.csv">View the historical predictions</a><a class="alt" href="output/backtest_retain_zeros.csv">View the historical predictions</a>
+</aside>
+</div>
+<details><summary>When is the bridge busiest?</summary>
+<p>Weekdays have two peaks. The counter averaged 371 crossings at 08:00 and 421 at 17:00. Weekends peaked at 190 around 14:00. These averages exclude the suspect dates. <a href="output/hourly_profile.csv">Hourly evidence</a></p></details>
+<details><summary>How did the model avoid looking ahead?</summary>
+<p>At each simulated Monday close the model learned weekday and seasonal patterns from Total up to that day, then forecast all seven days together. The test covers 2 December 2025 to 30 November 2026. The main comparison omits six suspect days and six missing prior-week comparisons. The source refreshes monthly, so the snapshot cannot confirm when those readings first became available.</p></details>
+<details><summary>How are the hourly forecasts calculated?</summary>
+<p>The last eight usable matching weekdays provide the hourly shares. Rounded counts add back to the daily predictions. The hourly file uses the main scenario with suspect dates excluded. <a href="output/forecast_hourly.csv">All 168 hourly forecasts</a></p></details>
+<footer><span>Seattle counter 65db-xm6k · Through 30 November 2026 · December actuals unavailable</span><a href="output/hour_flags.csv">Review flagged hours</a></footer>
+</main>
+</html>

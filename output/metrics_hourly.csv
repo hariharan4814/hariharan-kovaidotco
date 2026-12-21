@@ -1,0 +1,2 @@
+sample,forecast_mae,forecast_rmse,forecast_wape_pct,naive_mae,naive_rmse,naive_wape_pct,mae_reduction_pct,model_wins,hours
+paired regular hours,32.290469,54.192052,22.333743,39.342074,68.514783,27.210994,17.923825,4332,8352

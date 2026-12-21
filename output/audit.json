@@ -1,0 +1,35 @@
+{
+  "source_rows": 124139,
+  "window_rows": 34320,
+  "first_label": "2023-01-01 00:00:00",
+  "last_label": "2026-11-30 23:00:00",
+  "absent_labels": 0,
+  "duplicates": 0,
+  "nulls": {
+    "total": 15,
+    "fremont_bridge_nb": 15,
+    "fremont_bridge_sb": 15
+  },
+  "side_sum_checked": 34305,
+  "side_sum_mismatches": 0,
+  "usable_days": 1423,
+  "calendar_days": 1430,
+  "spring_gaps": 4,
+  "fall_single_labels": 4,
+  "missing_readings": 11,
+  "longest_zero_runs": [
+    133,
+    5
+  ],
+  "excluded_days": [
+    "2023-04-18",
+    "2026-11-13",
+    "2026-11-14",
+    "2026-11-15",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18"
+  ],
+  "observed_model_mae": 610.9832402234637,
+  "observed_targets": 358
+}

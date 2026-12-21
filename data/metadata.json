@@ -1,0 +1,468 @@
+{
+  "id" : "65db-xm6k",
+  "name" : "Fremont Bridge - Combined Bicycle and Scooter Counter",
+  "assetType" : "dataset",
+  "attribution" : "City of Seattle",
+  "averageRating" : 0,
+  "category" : "Transportation",
+  "createdAt" : 1363289854,
+  "description" : "The Fremont Bridge Bicycle Counter began operation in October 2012 and records the number of bikes that cross the bridge using the pedestrian/bicycle pathways. Inductive loops on the east and west pathways count the passing of bicycles regardless of travel direction. The data consists of a date/time field: Date, east pathway count field: Fremont Bridge NB,  and west pathway count field: Fremont Bridge SB. The count fields represent the total bicycles detected during the specified one hour period. Direction of travel is not specified, but in general most traffic in the Fremont Bridge NB field is travelling northbound and most traffic in the Fremont Bridge SB field is travelling southbound.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 43017,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "indexUpdatedAt" : 1573602780,
+  "licenseId" : "PUBLIC_DOMAIN",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 32845683,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1573602803,
+  "publicationGroup" : 733518,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1797011727,
+  "rowsUpdatedBy" : "psms-jbhq",
+  "tableId" : 16701869,
+  "totalTimesRated" : 0,
+  "viewCount" : 56677,
+  "viewLastModified" : 1797011725,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1533157127,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 1484304,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1533157127,
+    "targetAudience" : "public",
+    "workflowId" : 3127,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "failureCount" : 0,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "psms-jbhq",
+      "displayName" : "Zuniga, Rafael"
+    }
+  }, {
+    "state" : "submittable",
+    "submissionObject" : "internal_audience_request",
+    "submissionOutcome" : "change_audience",
+    "targetAudience" : "internal",
+    "workflowId" : 4739,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 438119041,
+    "name" : "Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "The date and hour of day object(s) are detected by the sensor.",
+    "fieldName" : "date",
+    "position" : 1,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 8621805,
+    "width" : 278,
+    "cachedContents" : {
+      "largest" : "2026-11-30T23:00:00.000",
+      "non_null" : "124139",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2012-10-02T14:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2012-10-02T15:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2012-10-02T16:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2012-10-02T17:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2012-10-02T18:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2012-10-02T19:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2012-10-02T20:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2012-10-02T21:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2012-10-02T22:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2012-10-02T23:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2012-10-03T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2012-10-03T01:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2012-10-03T02:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2012-10-03T03:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2012-10-03T04:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2012-10-03T05:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2012-10-03T06:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2012-10-03T07:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2012-10-03T08:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2012-10-02T13:00:00.000",
+        "count" : "1"
+      } ],
+      "not_null" : "62040",
+      "smallest" : "2012-10-02T13:00:00.000",
+      "count" : "124139",
+      "cardinality" : "124139"
+    },
+    "format" : {
+      "view" : "date_time"
+    }
+  }, {
+    "id" : 438119083,
+    "name" : "Fremont Bridge Sidewalks, south of N 34th St Total",
+    "dataTypeName" : "number",
+    "description" : "Total of both sidewalks",
+    "fieldName" : "fremont_bridge",
+    "position" : 2,
+    "renderTypeName" : "number",
+    "tableColumnId" : 90666357,
+    "width" : 356,
+    "cachedContents" : {
+      "largest" : "1097",
+      "non_null" : "124109",
+      "null" : "30",
+      "top" : [ {
+        "item" : "3",
+        "count" : "3296"
+      }, {
+        "item" : "2",
+        "count" : "3288"
+      }, {
+        "item" : "4",
+        "count" : "2970"
+      }, {
+        "item" : "1",
+        "count" : "2881"
+      }, {
+        "item" : "5",
+        "count" : "2609"
+      }, {
+        "item" : "6",
+        "count" : "2268"
+      }, {
+        "item" : "0",
+        "count" : "2052"
+      }, {
+        "item" : "7",
+        "count" : "1946"
+      }, {
+        "item" : "8",
+        "count" : "1716"
+      }, {
+        "item" : "9",
+        "count" : "1631"
+      }, {
+        "item" : "10",
+        "count" : "1434"
+      }, {
+        "item" : "11",
+        "count" : "1363"
+      }, {
+        "item" : "12",
+        "count" : "1207"
+      }, {
+        "item" : "13",
+        "count" : "1137"
+      }, {
+        "item" : "14",
+        "count" : "1113"
+      }, {
+        "item" : "15",
+        "count" : "1050"
+      }, {
+        "item" : "16",
+        "count" : "1007"
+      }, {
+        "item" : "18",
+        "count" : "979"
+      }, {
+        "item" : "17",
+        "count" : "957"
+      }, {
+        "item" : "19",
+        "count" : "926"
+      } ],
+      "not_null" : "62030",
+      "smallest" : "0",
+      "count" : "124139",
+      "cardinality" : "124139"
+    },
+    "format" : { }
+  }, {
+    "id" : 438119044,
+    "name" : "Fremont Bridge Sidewalks, south of N 34th St Cyclist West Sidewalk",
+    "dataTypeName" : "number",
+    "description" : "The total number of bicyclists traveling on the West sidewalk in one hour as recorded by the sensor.",
+    "fieldName" : "fremont_bridge_nb",
+    "position" : 3,
+    "renderTypeName" : "number",
+    "tableColumnId" : 8621806,
+    "width" : 537,
+    "cachedContents" : {
+      "largest" : "850",
+      "non_null" : "124109",
+      "null" : "30",
+      "top" : [ {
+        "item" : "1",
+        "count" : "5711"
+      }, {
+        "item" : "2",
+        "count" : "5479"
+      }, {
+        "item" : "0",
+        "count" : "4712"
+      }, {
+        "item" : "3",
+        "count" : "4476"
+      }, {
+        "item" : "4",
+        "count" : "3604"
+      }, {
+        "item" : "5",
+        "count" : "3020"
+      }, {
+        "item" : "6",
+        "count" : "2595"
+      }, {
+        "item" : "7",
+        "count" : "2275"
+      }, {
+        "item" : "8",
+        "count" : "2035"
+      }, {
+        "item" : "9",
+        "count" : "1868"
+      }, {
+        "item" : "10",
+        "count" : "1672"
+      }, {
+        "item" : "11",
+        "count" : "1646"
+      }, {
+        "item" : "12",
+        "count" : "1585"
+      }, {
+        "item" : "13",
+        "count" : "1557"
+      }, {
+        "item" : "15",
+        "count" : "1408"
+      }, {
+        "item" : "14",
+        "count" : "1387"
+      }, {
+        "item" : "16",
+        "count" : "1339"
+      }, {
+        "item" : "17",
+        "count" : "1272"
+      }, {
+        "item" : "18",
+        "count" : "1190"
+      }, {
+        "item" : "19",
+        "count" : "1123"
+      } ],
+      "not_null" : "62030",
+      "smallest" : "0",
+      "count" : "124139",
+      "cardinality" : "124139"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 438119043,
+    "name" : "Fremont Bridge Sidewalks, south of N 34th St Cyclist East Sidewalk",
+    "dataTypeName" : "number",
+    "description" : "The total number of bicyclists traveling on the East sidewalk in one hour as recorded by the sensor.",
+    "fieldName" : "fremont_bridge_sb",
+    "position" : 4,
+    "renderTypeName" : "number",
+    "tableColumnId" : 8621807,
+    "width" : 514,
+    "cachedContents" : {
+      "largest" : "722",
+      "non_null" : "124109",
+      "null" : "30",
+      "top" : [ {
+        "item" : "0",
+        "count" : "6610"
+      }, {
+        "item" : "1",
+        "count" : "6495"
+      }, {
+        "item" : "2",
+        "count" : "5469"
+      }, {
+        "item" : "3",
+        "count" : "4255"
+      }, {
+        "item" : "4",
+        "count" : "3326"
+      }, {
+        "item" : "5",
+        "count" : "2884"
+      }, {
+        "item" : "6",
+        "count" : "2542"
+      }, {
+        "item" : "7",
+        "count" : "2223"
+      }, {
+        "item" : "8",
+        "count" : "1987"
+      }, {
+        "item" : "9",
+        "count" : "1900"
+      }, {
+        "item" : "10",
+        "count" : "1748"
+      }, {
+        "item" : "11",
+        "count" : "1727"
+      }, {
+        "item" : "12",
+        "count" : "1594"
+      }, {
+        "item" : "13",
+        "count" : "1529"
+      }, {
+        "item" : "15",
+        "count" : "1451"
+      }, {
+        "item" : "14",
+        "count" : "1425"
+      }, {
+        "item" : "16",
+        "count" : "1364"
+      }, {
+        "item" : "17",
+        "count" : "1356"
+      }, {
+        "item" : "18",
+        "count" : "1287"
+      }, {
+        "item" : "19",
+        "count" : "1268"
+      } ],
+      "not_null" : "62030",
+      "smallest" : "0",
+      "count" : "124139",
+      "cardinality" : "124139"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Public Domain"
+  },
+  "metadata" : {
+    "jsonQuery" : {
+      "order" : [ {
+        "columnFieldName" : "date",
+        "ascending" : false
+      } ]
+    },
+    "custom_fields" : {
+      "Department" : {
+        "Department" : "Seattle Department of Transportation"
+      },
+      "Data Quality" : {
+        "Date Quality" : "Raw Data"
+      },
+      "Common Core" : {
+        "Contact Email" : "open.data@seattle.gov",
+        "Publisher" : "data.seattle.gov"
+      },
+      "Refresh Frequency" : {
+        "Frequency" : "Monthly"
+      }
+    },
+    "rowLabel" : "Hour of Day",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "psms-jbhq",
+    "displayName" : "Zuniga, Rafael",
+    "profileImageUrlLarge" : "/api/users/psms-jbhq/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/psms-jbhq/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/psms-jbhq/profile_images/TINY",
+    "screenName" : "Zuniga, Rafael",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : {
+    "orderBys" : [ {
+      "ascending" : false,
+      "expression" : {
+        "columnId" : 438119041,
+        "type" : "column"
+      }
+    } ]
+  },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "psms-jbhq",
+    "displayName" : "Zuniga, Rafael",
+    "profileImageUrlLarge" : "/api/users/psms-jbhq/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/psms-jbhq/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/psms-jbhq/profile_images/TINY",
+    "screenName" : "Zuniga, Rafael",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "bicycle", "traffic", "fremont", "seattle", "counts", "bike counts", "bike" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}
